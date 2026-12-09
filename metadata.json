@@ -1,0 +1,6 @@
+{
+  "name": "ScreenRise",
+  "description": "یک برنامه حرفه‌ای برای مدیریت زمان در شبکه‌های اجتماعی و مراقبت از سلامت چشم با تایمر شناور هوشمند",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
